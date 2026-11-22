@@ -1,0 +1,13 @@
+origem;destino;distancia_m;tipo;tempo_ms
+GER;ARM;175;principal;2.2
+ARM;CTR;265;principal;2.8
+ARM;HAB;315;principal;3.1
+ARM;OXI;255;principal;2.7
+CTR;COM;155;secundario;3.5
+CTR;MED;250;secundario;4.5
+CTR;HAB;335;secundario;5.3
+HAB;MED;225;principal;2.5
+OXI;AGR;290;secundario;4.9
+AGR;HAB;245;secundario;4.5
+AGR;LAB;210;secundario;4.1
+LAB;HAB;195;secundario;4.0

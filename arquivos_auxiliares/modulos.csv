@@ -1,0 +1,10 @@
+codigo;nome;tipo;x_m;y_m;consumo_kw;geracao_kw;prioridade;capacidade_kwh;comunicacao;status
+GER;Geração de Energia;geracao;0;0;4;200;5;0;50;ativo
+ARM;Armazenamento de Energia;armazenamento;160;0;3;0;5;600;30;ativo
+CTR;Centro de Controle;controle;160;240;18;0;5;10;120;ativo
+COM;Comunicação;comunicacao;160;380;12;0;4;8;90;ativo
+MED;Suporte Médico;saude;380;300;15;0;5;12;45;ativo
+HAB;Habitação;habitacao;430;100;35;0;5;20;40;ativo
+OXI;Produção de Oxigênio;suporte_vida;160;-230;30;0;5;25;20;ativo
+AGR;Agricultura;agricultura;400;-120;28;0;4;15;25;alerta
+LAB;Laboratório Científico;pesquisa;560;-20;22;0;2;5;35;ativo
