@@ -13,6 +13,7 @@
 ## Integrantes
 
 - <a href="https://github.com/felipxv">Felipe de Barros Franco</a> RM575777
+- <a href="https://github.com/Guilherme-AVVO">Guilherme Santos</a> RM575786
 
 ## Descrição
 
