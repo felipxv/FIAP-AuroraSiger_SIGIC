@@ -1,19 +1,22 @@
 """ Testes do SIGIC (Aurora Siger): confere, com 'assert', se cada parte do sistema faz o que deveria.
  Cada teste imprime OK, se estiver tudo certo. Se algo falhar, o Python aponta qual conferência falhou.
 
- Executar na pasta do projeto:  python testes.py
- (este arquivo é só do repositório; o .zip da entrega leva o codigo_fonte.py e a pasta arquivos_auxiliares) """
+ Executar na pasta do projeto:  python src/testes.py """
 
 import math
 
-from codigo_fonte import (carregar_rede, buscar_modulo, montar_matriz, grau, bfs, dfs, dijkstra,
-                          caminho_minimo, conexoes_criticas, modulos_criticos, modulos_fora_de_operacao,
-                          eficiencia_da_rota, validar_linha_modulo, validar_linha_conexao, formatar,
-                          perda_percentual, taxa_de_perda, derivada_numerica, distancia_limite,
-                          consumo_modelo, consumo_marginal, consumo_medio, tamanho_otimo,
-                          evoluir_armazenamento, calcular_eficiencia, distribuir_energia, propor_conexoes,
-                          adicionar_conexao, ranking_criticidade, criticidade, geracao_total, consumo_total,
-                          COEFICIENTE_PERDA)
+from constantes import COEFICIENTE_PERDA
+from validacao import validar_linha_modulo, validar_linha_conexao
+from dados import (carregar_rede, montar_matriz, grau, modulos_fora_de_operacao,
+                   geracao_total, consumo_total)
+from consultas import formatar, buscar_modulo, criticidade
+from exploracao import bfs, dfs, conexoes_criticas, modulos_criticos
+from caminhos import caminho_minimo, eficiencia_da_rota
+from simulacoes import distribuir_energia, propor_conexoes, adicionar_conexao
+from modelagem import (perda_percentual, taxa_de_perda, derivada_numerica, distancia_limite,
+                       consumo_modelo, consumo_marginal, consumo_medio, tamanho_otimo,
+                       evoluir_armazenamento)
+from indicadores import calcular_eficiencia, ranking_criticidade
 
 
 def rede_nova():

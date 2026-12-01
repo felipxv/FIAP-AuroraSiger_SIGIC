@@ -71,20 +71,31 @@ A opção 11 do menu calcula, a partir dos dados: uso sustentável de energia e 
 
 ## Estrutura de pastas
 
-```
-├── codigo_fonte.py                  programa principal (menu no terminal)
-├── arquivos_auxiliares/
-│   ├── modulos.csv                  módulos (vértices) e seus dados
-│   └── conexoes.csv                 conexões (arestas) e seus pesos
-├── rede_colonia.pdf                 diagrama da rede
-├── documentacao_complementar.pdf    documentação do modelo, algoritmos e ESG
-├── link_video.txt                   link do vídeo de apresentação
-├── testes.py                        testes automáticos (só no repositório)
-├── docs/uso_ia.md                   uso de inteligência artificial
-└── assets/logo-fiap.png
-```
+- **`arquivos_auxiliares/`** Bases de dados fictícias da colônia:
+  - `modulos.csv`: módulos (vértices) e seus dados operacionais;
+  - `conexoes.csv`: conexões (arestas) e seus pesos (distância, tipo de cabo e tempo).
 
-Os arquivos da raiz, exceto `README.md`, `testes.py`, `docs/` e `assets/`, formam o `.zip` da entrega.
+- **`src/`** Código-fonte em Python dividido por responsabilidade:
+  - `sistema.py`: menu de terminal e interação com o operador (arquivo executável);
+  - `constantes.py`: situações válidas, coeficientes de perda, critérios e parâmetros dos modelos;
+  - `validacao.py`: validação das linhas de `modulos.csv` e `conexoes.csv`;
+  - `dados.py`: leitura dos arquivos e montagem das estruturas da rede (lista e matriz de adjacência);
+  - `consultas.py`: mapa, tabelas, busca de módulos, criticidade e formatação;
+  - `exploracao.py`: busca em largura (BFS), busca em profundidade (DFS), pontes e módulos críticos;
+  - `caminhos.py`: algoritmo de Dijkstra nos três critérios e reconstrução de rotas;
+  - `simulacoes.py`: otimização de rotas, simulações de falhas, escassez de energia e expansão;
+  - `modelagem.py`: modelos matemáticos de perda, consumo, tamanho ótimo e armazenamento;
+  - `indicadores.py`: eficiência operacional, ranking de criticidade e análise ESG;
+  - `testes.py`: testes automáticos.
+
+- **`docs/`** Documentação do projeto:
+  - `uso_ia.md`: registro do uso de inteligência artificial.
+
+- **`assets/`** Logo da FIAP usada neste README.
+
+- **`rede_colonia.pdf`** Diagrama da rede da colônia.
+
+- **`README.md`** Este arquivo.
 
 ## Links e Observações
 
@@ -107,10 +118,16 @@ O sistema é um protótipo com dados fictícios. O uso de IA no projeto está de
 ```bash
 git clone https://github.com/felipxv/FIAP-AuroraSiger_SIGIC.git
 cd FIAP-AuroraSiger_SIGIC
-python codigo_fonte.py
+python src/sistema.py
 ```
 
-No Windows, se `python` não funcionar, use `py codigo_fonte.py`. A pasta `arquivos_auxiliares/` precisa ficar ao lado do `codigo_fonte.py`. Para rodar os testes: `python testes.py`.
+Para rodar os testes automáticos:
+
+```bash
+python src/testes.py
+```
+
+No Windows, se `python` não funcionar, use `py src/sistema.py` e `py src/testes.py`. Em alguns sistemas o comando é `python3` em vez de `python`.
 
 ### Menu
 
