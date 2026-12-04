@@ -101,7 +101,7 @@ A opção 11 do menu calcula, a partir dos dados: uso sustentável de energia e 
 
 ### Links do Projeto
 
-- **[Vídeo de apresentação no YouTube (não listado)]** - infraestrutura, grafo, algoritmos, estruturas, modelagem, ESG e demonstração em Python.
+- **[Vídeo no YouTube (não listado)](https://youtu.be/D6kfZ53T3oI)** - Apresentação do funcionamento. Infraestrutura, grafo, algoritmos, estruturas, modelagem, ESG e demonstração em Python.
 
 ### Decisões Técnicas
 
